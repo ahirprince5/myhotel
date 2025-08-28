@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Hotel Greenland and Resort</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: #004d40;
+            color: #fff;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            text-align: center;
+            margin: 0.5rem 0;
+        }
+
+        .nav-links {
+            list-style: none;
+            text-align: center;
+        }
+
+        .nav-links li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a.active,
+        .nav-links a:hover {
+            color: #a8dadc;
+        }
+
+        .hero-section {
+            background: url('resort-banner.jpg') no-repeat center center/cover;
+            height: 300px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 77, 64, 0.7);
+            color: #fff;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .hero-overlay h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-overlay p {
+            font-size: 1.25rem;
+        }
+
+        .about-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 2rem 0;
+            background: #fff;
+            align-items: center;
+        }
+
+        .about-section .content {
+            flex: 1;
+        }
+
+        .about-section .content h2 {
+            font-size: 2.5rem;
+            color: #004d40;
+            margin-bottom: 1rem;
+        }
+
+        .about-section .content p {
+            margin: 0.5rem 0;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .about-section .content .btn {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.75rem 1.5rem;
+            color: #fff;
+            background: #004d40;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .about-section .content .btn:hover {
+            background: #00695c;
+        }
+
+        .about-section .image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .about-section .image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+
+        .footer p {
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Hotel Greenland and Resort</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-overlay">
+                <div class="container">
+                    <h2>Welcome to Hotel Greenland and Resort</h2>
+                    <p>Your ultimate destination for luxury, comfort, and serenity.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="content">
+                    <h2>About Us</h2>
+                    <p>
+                        At Hotel Greenland and Resort, we are committed to providing an exceptional experience in a tranquil setting. Our luxurious accommodations, world-class amenities, and warm hospitality make us the preferred choice for travelers from around the globe.
+                    </p>
+                    <p>
+                        Whether you're here for relaxation or adventure, we offer a variety of experiences tailored to your needs. Enjoy rejuvenating spa sessions, exquisite dining, and breathtaking views that soothe the soul.
+                    </p>
+                    <p>
+                        Our team is dedicated to ensuring your stay is nothing short of extraordinary. Let us be part of your unforgettable journey.
+                    </p>
+
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Hotel Greenland and Resort. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

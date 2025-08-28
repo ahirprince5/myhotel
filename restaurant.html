@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Page</title>
+    <style>
+        /* General styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        .header {
+            background-color: #8361ff;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+        }
+
+        p {
+            margin: 0 0 10px;
+        }
+
+        .home-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #fff;
+            color: #000000;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .home-btn:hover {
+            background-color: #8361ff;
+            color: #fff;
+        }
+
+        /* Section styles */
+        .restaurant-type, .menu-section {
+            padding: 20px;
+        }
+
+        .restaurant-list, .menu {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .restaurant, .menu-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            width: calc(33.333% - 20px);
+            box-sizing: border-box;
+            transition: transform 0.3s;
+        }
+
+        .restaurant:hover, .menu-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .price {
+            font-weight: bold;
+            color: #ff6f61;
+        }
+
+        /* Footer styles */
+        .footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Welcome to The Hotel Greenlan Restaurant</h1>
+        <p>Your one-stop destination for diverse cuisines!</p>
+        <button class="home-btn"><a href="index.html">Home</a></button>
+    </header>
+    
+    <main>
+        <section class="restaurant-type">
+            <h2>Types of Restaurants</h2>
+            <div class="restaurant-list">
+                <div class="restaurant">
+                    <h3>Italian Cuisine</h3>
+                    <p>Authentic pastas, pizzas, and more.</p>
+                </div>
+                <div class="restaurant">
+                    <h3>Indian Cuisine</h3>
+                    <p>Rich, spicy, and flavorful dishes.</p>
+                </div>
+                <div class="restaurant">
+                    <h3>Japanese Cuisine</h3>
+                    <p>Sushi, ramen, and a variety of seafood dishes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section">
+            <h2>Our Menu</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic Italian pizza with fresh basil and mozzarella.</p>
+                   
+                </div>
+                <div class="menu-item">
+                    <h3>Butter Chicken</h3>
+                    <p>Rich, creamy, and aromatic chicken curry.</p>
+                    
+                </div>
+                <div class="menu-item">
+                    <h3>Sushi Platter</h3>
+                    <p>Assorted sushi rolls with fresh seafood.</p>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 THE Hotel Greenlan and resort | All rights reserved.</p>
+    </footer>
+</body>
+</html>

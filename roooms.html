@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms - Hotel Greenland and Resort</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            background-color: #f0f8ff;
+            line-height: 1.6;
+        }
+
+        .header {
+            background: #0077b6;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+        }
+
+        .rooms-section {
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .rooms-section h2 {
+            font-size: 2.5rem;
+            color: #0077b6;
+            margin-bottom: 1.5rem;
+        }
+
+        .rooms-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            padding: 0 1rem;
+        }
+
+        .room-card {
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            width: 300px;
+            transition: transform 0.3s;
+        }
+
+        .room-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .room-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .room-details {
+            padding: 1rem;
+        }
+
+        .room-details h3 {
+            font-size: 1.5rem;
+            color: #023e8a;
+            margin-bottom: 0.5rem;
+        }
+
+        .room-details p {
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .room-details .btn {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            color: #fff;
+            background: #0077b6;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .room-details .btn:hover {
+            background: #0096c7;
+        }
+
+        .footer {
+            background: #023e8a;
+            color: #fff;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+
+        .footer p {
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Our Rooms</h1>
+    </header>
+
+    <main>
+        <section class="rooms-section">
+            <h2>Choose Your Perfect Stay</h2>
+            <div class="rooms-container">
+                <div class="room-card">
+                    <img src="image\r1.jpg" alt="Luxury Room">
+                    <div class="room-details">
+                        <h3>Luxury Room</h3>
+                        <p>Experience unmatched elegance with stunning views, king-sized beds, and premium amenities.</p>
+                        <a href="index.html" class="btn">HOME</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <img src="image/r2.jpg" alt="Deluxe Room">
+                    <div class="room-details">
+                        <h3>Deluxe Room</h3>
+                        <p>A perfect blend of comfort and style, featuring modern decor and excellent facilities.</p>
+                        <a href="index.html" class="btn">HOME</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <img src="image/ami.jpg">
+                    <div class="room-details">
+                        <h3>Executive Suite</h3>
+                        <p>Indulge in ultimate luxury with spacious suites, private lounges, and top-notch service.</p>
+                        <a href="index.html" class="btn">HOME</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Hotel Greenland and Resort. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Gallery</title>
+    <style>
+       
+        body, h1 {
+            margin: 0;
+            padding: 0;
+        }
+        
+    
+        .gallery-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+       
+        h1 {
+            font-size: 2.5em;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+    
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+       
+        .gallery-item {
+            width: 280px;
+            height: 180px;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+      
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #779eb2;
+            color: #fff;
+        }
+
+        .home-btn {
+            background-color: #0d6dd3;
+            color: white;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .home-btn:hover {
+            background-color: #30b5c4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1>Hotel Room Gallery</h1>
+        
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="image\g3.jpg" alt="Room 1">
+            </div>
+            <div class="gallery-item">
+                <img src="image\g5.jpg" alt="Room 2">
+            </div>
+            <div class="gallery-item">
+                <img src="image\g6.jpg" alt="Room 3">
+            </div>
+            <div class="gallery-item">
+                <img src="image\home3.jpg" alt="Room 4">
+            </div>
+            <div class="gallery-item">
+                <img src="image\w1.jpg" alt="Room 5">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <a href="index.html" class="home-btn">Home</a>
+    </footer>
+
+</body>
+</html>
